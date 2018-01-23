@@ -1,6 +1,6 @@
 * Feeds (mocks : https://github.com/ISDStudentsInitiative/Jay/tree/repository/Mockup/Mockups/feeds)
-
-
+![](https://github.com/ISDStudentsInitiative/Jay/blob/repository/Mockup/Mockups/feeds/feeds_desktop.png)
+![](https://github.com/ISDStudentsInitiative/Jay/blob/repository/Mockup/Mockups/feeds/feeds_mobile.png)
 
 
 * Comments (mocks : https://github.com/ISDStudentsInitiative/Jay/tree/repository/Mockup/Mockups/comments)
